@@ -1,0 +1,363 @@
+/*.navbar-brand img {
+    max-width:50px; /* Adjust based on your logo size 
+    height:auto;
+    zoom:1;
+  }*/
+  .navbar{
+    background-color: white;
+  }
+  .nav-link{
+    color: black;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    text-decoration: none;
+  }
+  .nav-link:hover{
+      color: white;
+      background-color: black;
+  }
+.carousel-item {
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    filter: brightness(80%);
+  }
+
+  /* Black overlay */
+ .carousel-item::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0,0); /* Black overlay with 50% opacity */
+    z-index: 1;
+  }
+
+  /* Centering content */
+   .carousel-caption {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+    color: white;
+    text-align: center;
+  }
+
+   .carousel-caption h1 {
+    font-size: 3rem;
+    font-weight: bold;
+  }
+
+  .carousel-caption p {
+    font-size: 1.2rem;
+  }
+
+   .carousel-caption .btn {
+    padding: 10px 25px;
+    font-size: 1.1rem;
+    background-color: #fff;
+    color: #000;
+    border-radius: 25px;
+  }
+
+  /* Make responsive for smaller screens */
+  @media (max-width: 768px) {
+     .carousel-caption h1 {
+      font-size: 2rem;
+    }
+     .carousel-caption p {
+      font-size: 1rem;
+    }
+  }
+
+ 
+  .intro-section {
+    background-image: url('your-background-image.jpg'); 
+    background-size: cover;
+    background-position: center;
+    padding: 100px 0;
+    position: relative;
+    color: black;
+  }
+
+  /* Dark overlay */
+  .intro-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0); /* Dark overlay */
+    z-index: 1;
+  }
+
+  /* Text content */
+  .intro-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+  }
+
+  .intro-content p {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    max-width: 800px;
+    margin: 0 auto 20px;
+  }
+
+  .intro-content .btn {
+    padding: 10px 25px;
+    font-size: 1.1rem;
+    background-color: #007bff;
+    color: white;
+    border-radius: 25px;
+    text-transform: uppercase;
+  }
+
+  /* Responsive adjustments */
+  @media (max-width: 768px) {
+    .intro-content p {
+      font-size: 1rem;
+    }
+
+    .intro-content h2 {
+      font-size: 2rem;
+    }
+  }
+
+
+  /* Loan Section Slider*/ 
+  #loan-section{
+    background-color:  #f8f9fa;
+  }
+  #loanSlider .carousel-inner{
+    height: 370px; /* Adjust the height based on your requirement */
+    background-color: #f8f9fa;
+  }
+#loanSlider.loan-section {
+    height: 200px;
+    width: 100%;
+    position: relative;
+    background-color: #f8f9fa;
+  }
+
+  /* Carousel Item */
+  #loanSlider.carousel-item {
+    height: 50vh;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    filter: brightness(100%);
+    align-items: center;
+  }
+
+  /* Left and right divs within the slide */
+   .loan-box {
+    width: 48%;
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+  }
+
+  .loan-box-left {
+    float: left;
+    margin-right: 2%;
+  }
+
+  .loan-box-right {
+    float: right;
+    margin-left: 2%;
+  }
+
+  /* Dark overlay for the individual boxes*/
+  .loan-box::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color:; 
+    z-index: 1;
+  }
+
+  /* Loan Section Container*/
+  .loan-slide-content {
+    position: relative;
+    z-index: 2;
+    padding: 10px;
+    color: white;
+    text-align: center;
+    text-decoration:double;
+  }
+
+#loanSlider.carousel-control-prev-icon,
+  .carousel-control-next-icon {
+    background-color: black;
+    padding: 10px;
+    border-radius: 50%;
+  }
+
+  #loanSlider .carousel-indicators button {
+    background-color:#6c757d;
+  }
+
+  /* Responsive adjustments*/
+  @media (max-width: 768px) {
+    .loan-box {
+      width: 100%;
+      margin-bottom: 20px;
+    }
+
+    .loan-box-left,
+    .loan-box-right {
+      float: none;
+      margin: 0;
+    }
+  }
+  
+  
+
+  .about-section {
+    padding: 50px 0;
+  }
+
+  .about-section h2 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+  }
+
+  .about-section .tab-content h3 {
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+  }
+
+  .about-section .tab-content p {
+    font-size: 1rem;
+    margin-bottom: 20px;
+  }
+
+  .about-section .btn {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    border-radius: 25px;
+  }
+
+  /* Image styling */
+  .about-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+  }
+
+  /* Adjustments for smaller screens */
+  @media (max-width: 768px) {
+    .about-section h2 {
+      font-size: 2rem;
+    }
+
+    .about-section .tab-content h3 {
+      font-size: 1.5rem;
+    }
+  }
+
+
+  /*deposite*/
+  #deposit-section {
+    background-color: #f8f9fa; 
+  }
+  
+  #deposit-section h2 {
+    font-size: 2.5rem;
+    font-weight: bold;
+  }
+  
+  #deposit-section p {
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin: 0 auto;
+    color: #6c757d;
+  }
+  
+  .service-box {
+    background-color: white;
+    border-radius: 10px;
+    transition: transform 0.3s ease-in-out;
+  }
+  
+  .service-box:hover {
+    transform: translateY(-10px); /* Lift the box slightly on hover */
+  }
+  
+  .service-box .icon {
+    color: #007bff; /* Primary color for the icons */
+  }
+  
+  .service-box h4 {
+    margin-top: 15px;
+    font-size: 1.5rem;
+  }
+  
+  .service-box p {
+    font-size: 1rem;
+    margin: 10px 0 20px;
+    color: #6c757d;
+  }
+  
+  .service-box a {
+    font-size: 0.9rem;
+  }
+
+
+  #contact-us {
+    background-color: #f8f9fa; /* Light background for the section */
+  }
+  
+  #contact-us h4 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+  }
+  
+  .contact-info, .opening-hours {
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    transition: box-shadow 0.3s ease-in-out;
+  }
+  
+  .contact-info:hover, .opening-hours:hover {
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); /* Add shadow on hover */
+  }
+  
+  .contact-info p, .opening-hours ul {
+    font-size: 1rem;
+    color: #6c757d;
+  }
+  
+  .opening-hours ul li {
+    margin-bottom: 10px;
+  }
+  
+  #contact-us img {
+    max-width: 100%;
+    height: auto;
+  }
+  
+  @media (max-width: 768px) {
+    #contact-us .contact-info, #contact-us .opening-hours {
+      margin-bottom: 20px;
+    }
+  }
+  
+  

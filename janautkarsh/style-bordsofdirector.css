@@ -1,0 +1,70 @@
+.navbar-brand img {
+    max-width: 50px; /* Adjust based on your logo size */
+    height: auto;
+  }
+  #board-of-directors h1 {
+    font-size: 3rem;
+    margin-bottom: 40px;
+    margin-top: 20px;
+  }
+  #directors-info{
+    margin-top: -50px;
+  }
+  
+  .director-card img {
+    width: 350px; /* Adjust size as needed */
+    height: 400px;
+    object-fit: cover;
+  }
+  
+  .director-card h3 {
+    font-size: 1.5rem;
+    margin-top: 10px;
+  }
+  
+  .director-card p {
+    font-size: 1rem;
+    margin: 5px 0;
+  }
+  
+  @media (max-width: 768px) {
+    #board-of-directors h1 {
+      font-size: 2.5rem;
+    }
+  
+    .director-card h3 {
+      font-size: 1.2rem;
+    }
+  
+    .director-card p {
+      font-size: 0.9rem;
+    }
+  }
+
+  .info-card img {
+    width: 200px;
+    height: 250px; /* Adjust the height to fit the design */
+    object-fit: cover; /* Ensures the image covers the div without stretching */
+  }
+  
+  .info-card h4 {
+    font-size: 1.3rem;
+    margin-top: 10px;
+  }
+  
+  .info-card p {
+    font-size: 1rem;
+    margin: 3px 0;
+  }
+  
+  @media (max-width: 768px) {
+    .info-card h4 {
+      font-size: 1.1rem;
+    }
+  
+    .info-card p {
+      font-size: 0.9rem;
+    }
+  }
+  
+  

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f8f9fa;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            width: 80%;
+            margin: 0 auto;
+            padding: 150px;
+        }
+        .contact-header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .contact-header h2 {
+            font-size: 36px;
+            margin: 0;
+        }
+        .contact-header p {
+            color: #6c757d;
+            margin: 10px 0 0;
+        }
+        .contact-header hr {
+            width: 50px;
+            border: 2px solid #007bff;
+            margin: 10px auto;
+        }
+        .contact-info {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 20px;
+        }
+        .contact-info .info-box {
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            flex: 1;
+            margin: 0 10px;
+        }
+        .contact-info .info-box i {
+            font-size: 24px;
+            color: #007bff;
+            margin-bottom: 10px;
+        }
+        .contact-info .info-box h3 {
+            font-size: 18px;
+            margin: 0 0 10px;
+        }
+        .contact-info .info-box p {
+            margin: 0;
+            color: #6c757d;
+        }
+        .contact-form {
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        .contact-form input, .contact-form textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ced4da;
+            border-radius: 4px;
+        }
+        .contact-form button {
+            background: #007bff;
+            color: #fff;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        .contact-form button:hover {
+            background: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <a href="#" class="logo">PORTFOLIO</a>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="aindex.html">About</a>
+        <a href="skill_index.html">Skills</a>
+        <a href="project_index.html">Projects</a>
+        <a href="Contact_index.html">Contact</a>
+    </nav>
+</header>
+
+<div class="container">
+    <div class="contact-info">
+        <div class="info-box">
+            <i class="fas fa-map-marker-alt"></i>
+            <h3>Address</h3>
+            <p>RAJARAMBAPU INSTITUTE OF TECHNOLOGY, ISLAMPUR</p>
+        </div>
+        <div class="info-box">
+            <i class="fas fa-phone-alt"></i>
+            <h3>Call Us</h3>
+            <p>+917755993156</p>
+        </div>
+        <div class="info-box">
+            <i class="fas fa-envelope"></i>
+            <h3>Email Us</h3>
+            <p>2203066@ritindia.edu</p>
+        </div>
+    </div>
+
+    <div class="contact-form">
+        <form onsubmit="return validateForm(event)">
+            <div style="display: flex; justify-content: space-between;">
+                <input type="text" id="name" placeholder="Your Name" style="width: 48%;">
+                <input type="email" id="email" placeholder="Your Email" style="width: 48%;">
+            </div>
+            <input type="text" id="subject" placeholder="Subject">
+            <textarea id="message" placeholder="Message" rows="5"></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </div>
+</div>
+
+<script>
+    function validateForm(event) {
+        event.preventDefault();  // Prevent form submission for validation
+
+        const name = document.getElementById('name').value.trim();
+        const email = document.getElementById('email').value.trim();
+        const subject = document.getElementById('subject').value.trim();
+        const message = document.getElementById('message').value.trim();
+
+        if (!name || !email || !subject || !message) {
+            alert('Please fill out all fields correctly.');
+            return false;  // Validation failed
+        }
+
+        const emailPattern = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/;
+        if (!email.match(emailPattern)) {
+            alert('Please enter a valid email address.');
+            return false;  // Validation failed
+        }
+
+        alert('Data sent successfully!');
+        // Reset form after submission
+        document.querySelector('form').reset();
+        return true;
+    }
+</script>
+
+</body>
+</html>
